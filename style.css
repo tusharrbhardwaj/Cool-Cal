@@ -1,0 +1,66 @@
+html{
+    background-color: rgb(196, 190, 190);
+}
+
+/* *{
+    box-sizing: border-box;
+} */
+
+h1{
+    color: white;
+    text-align: center;
+    font-size: 7vh;
+}
+
+#calc{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.borderline{
+    display: flex;
+    flex-direction: column;
+    border: 3px solid rgb(255, 255, 255);
+    padding: 10px 20px;
+    width: 30vw;
+    height: 80vh;
+    border-radius: 2vh;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.display{
+    height: 15vh;
+    width: 29vw;
+    margin-top: 2vh;
+    border-radius: 2vh;
+    border: white;
+    text-align: right;
+    font-size: 4vh;
+}
+
+.inputs{
+    display: flex;
+    margin-top: 2vh;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2vh;
+}
+
+.inputs button{
+    width: 5vw;
+    height: 3vh;
+    padding: 5vh;
+    font-size: 3vh;
+    text-align: center;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inputs button:hover{
+    border-color: white;
+}
